@@ -1,16 +1,32 @@
-## Hi there 👋
+# Howdy, I'm AshleyHo35254 ☕
 
-<!--
-**AshleyHo35254/AshleyHo35254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer who is into drums and puzzles
 
-Here are some ideas to get you started:
+**Things I build with:** JavaScript & Node.js, Elixir, Go, TypeScript, React & Node.js, Perl, PHP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I still keep a TODO.txt.
+
+### What I'm up to
+
+- 🔨 Building a home lab setup
+- 🧪 Exploring testing
+- 📚 Learning Swift and Rust
+
+### Quick intro
+
+- 🔭 Currently building a static site generator
+- 🎯 Interested in type systems and CLI design
+- 💬 Ask me about databases
+
+### Off-screen
+
+- Big on manga
+- Trying to keep the plants alive
+
+_Happy coding!_
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
